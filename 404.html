@@ -2,6 +2,9 @@
 layout: default
 title: Not found
 body_class: page-404
+# Keep the error page out of sitemap.xml: the plugin's built-in exclusion
+# expects /404.html, but this site's pretty permalink serves the page at /404/.
+sitemap: false
 ---
 <section class="page-shell">
   <header class="page-heading">
