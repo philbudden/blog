@@ -41,3 +41,28 @@
 <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS Feed" href="{{ '/feed.xml' | absolute_url }}">
 {% include analytics.html %}
+{% if page.layout == 'article' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ canonical_url | jsonify }}
+  },
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page_description | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": "Philip Budden"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Philip Budden",
+    "url": {{ site.url | jsonify }}
+  }{% if page.social_image %},
+  "image": {{ page.social_image | absolute_url | jsonify }}{% endif %}
+}
+</script>
+{% endif %}
