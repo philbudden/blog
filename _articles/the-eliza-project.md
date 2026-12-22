@@ -9,6 +9,8 @@ tags:
   - judgment
 draft: false
 layout: article
+social_image: /assets/social/the-eliza-project.png
+social_image_alt: "The Eliza Project: An Experiment in AI Delegation — building a personal AI assistant that learns from experience"
 ---
 
 # The Eliza Project: An Experiment in AI Delegation

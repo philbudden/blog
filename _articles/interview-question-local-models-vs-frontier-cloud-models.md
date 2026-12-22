@@ -10,6 +10,8 @@ tags:
 series: interview-questions
 draft: false
 layout: article
+social_image: /assets/social/interview-question-local-models-vs-frontier-cloud-models.png
+social_image_alt: "local AI models versus frontier cloud models — learning where local and frontier systems each make sense"
 ---
 
 *What changed my mind was accepting that local and frontier models do different jobs well.*

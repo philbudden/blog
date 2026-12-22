@@ -12,6 +12,8 @@ tags:
 series: interview-questions
 draft: false
 layout: article
+social_image: /assets/social/interview-question-what-capabilities-and-roles-are-needed-as-an-organisation-moves-beyond-operational-reporting.png
+social_image_alt: "organisation moves beyond operational reporting — governed data engineering foundations, decision-makers with authority to act"
 ---
 
 # What capabilities and roles are needed as an organisation moves beyond operational reporting?

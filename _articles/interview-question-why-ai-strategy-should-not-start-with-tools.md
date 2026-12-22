@@ -12,6 +12,8 @@ tags:
 series: interview-questions
 draft: false
 layout: article
+social_image: /assets/social/interview-question-why-ai-strategy-should-not-start-with-tools.png
+social_image_alt: "why AI strategy should not start with tools — responsible AI strategy starts with organisational purpose, foundations, governance, and operating model"
 ---
 
 *Because adopting AI tools is not the same thing as having an AI strategy.*

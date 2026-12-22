@@ -11,6 +11,8 @@ tags:
 series: working-with-ai
 draft: false
 layout: article
+social_image: /assets/social/writing-effective-prompts-for-generative-ai.png
+social_image_alt: "Writing Effective Prompts for Generative AI — A practical guide to writing clearer prompts for generative AI, with an emphasis on context, constraints, and usable outputs."
 ---
 
 *A practical guide for shared use across technical teams*
