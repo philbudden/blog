@@ -49,3 +49,8 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+
+# jekyll-sitemap generates sitemap.xml and robots.txt (see the Gemfile
+# comment for the full plugin assessment of 22 December 2026).
+plugins:
+  - jekyll-sitemap
