@@ -9,6 +9,10 @@ highlighter: rouge
 permalink: pretty
 latest_posts_count: 8
 
+# Site-wide analytics. Set `goatcounter` to the GoatCounter site
+# code to enable the count script; remove it to disable analytics.
+goatcounter: philipbudden.goatcounter.com
+
 collections:
   articles:
     output: true
