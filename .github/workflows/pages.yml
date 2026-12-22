@@ -27,6 +27,9 @@ jobs:
           ruby-version: "3.2"
           bundler-cache: true
 
+      - name: Validate article metadata
+        run: python3 tools/validate_article_metadata.py
+
       - name: Build site
         run: bundle exec jekyll build --trace
 
