@@ -11,6 +11,8 @@ tags:
 series: working-with-ai
 draft: false
 layout: article
+social_image: /assets/social/the-more-work-ai-does-the-more-judgment-matters.png
+social_image_alt: "The More Work AI Does, the More Judgment Matters — human judgment around specification, evaluation, and accountability"
 ---
 
 # The More Work AI Does, the More Judgment Matters

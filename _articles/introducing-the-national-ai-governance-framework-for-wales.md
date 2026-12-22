@@ -9,6 +9,8 @@ tags:
   - social-housing
 draft: false
 layout: article
+social_image: /assets/social/introducing-the-national-ai-governance-framework-for-wales.png
+social_image_alt: "Introducing the National AI Governance Framework for Wales — what it asks of organisations"
 ---
 
 # Introducing the National AI Governance Framework for Wales

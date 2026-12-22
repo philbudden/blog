@@ -11,6 +11,8 @@ tags:
 series: data-foundations
 draft: false
 layout: article
+social_image: /assets/social/data-quality-is-an-ownership-problem.png
+social_image_alt: "Data Quality is an Ownership Problem — data quality only improves when visible defects have a route to ownership"
 ---
 
 # Data Quality is an Ownership Problem

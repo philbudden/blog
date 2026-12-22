@@ -12,6 +12,8 @@ tags:
 series: interview-questions
 draft: false
 layout: article
+social_image: /assets/social/interview-question-future-role-of-data-engineers-in-an-ai-assisted-organisation.png
+social_image_alt: "the future role of data engineers in an AI-assisted organisation — trusted data foundations, orchestration, validation"
 ---
 
 # What do you believe about the future role of data engineers in an AI-assisted organisation?

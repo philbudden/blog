@@ -10,6 +10,8 @@ tags:
   - responsible-ai
 draft: false
 layout: article
+social_image: /assets/social/the-real-choice-behind-open-and-closed-ai.png
+social_image_alt: "The Real Choice Behind Open and Closed AI — responsible decisions depend on how control, scrutiny, responsibility, and dependency are distributed"
 ---
 
 # The Real Choice Behind Open and Closed AI
